@@ -10,8 +10,10 @@ use std::process::Command;
 
 const APPLE_EPOCH_OFFSET: i64 = 978_307_200;
 
-const ENTRIES_DIR: &'static str = "AppleJournalEntries/Entries";
-const RESOURCES_DIR: &'static str = "AppleJournalEntries/Resources";
+const DARKTABLE_INSTALLATION_LOCATION: &str = "/Applications/darktable.app/Contents/MacOS/darktable-cli";
+
+const ENTRIES_DIR: &str = "AppleJournalEntries/Entries";
+const RESOURCES_DIR: &str = "AppleJournalEntries/Resources";
 
 fn main() {
     _ = std::fs::remove_dir_all("output");
@@ -327,7 +329,7 @@ fn repair_and_copy_as_jpeg(input: &str, output: &str) {
 }
 
 fn dng_to_png(input_file_path: &str, output_file_path: &str) {
-    let status = Command::new("/Applications/darktable.app/Contents/MacOS/darktable-cli")
+    let status = Command::new(DARKTABLE_INSTALLATION_LOCATION)
         .arg(input_file_path)
         .arg(output_file_path)
         .status()

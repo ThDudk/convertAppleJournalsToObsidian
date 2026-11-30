@@ -2,6 +2,7 @@
 name = "convertAppleJournalsToObsidian"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
 
 [dependencies]
 chrono = "0.4.45"
@@ -9,5 +10,4 @@ scraper = "0.29.0"
 json = "0.12.4"
 libheif-rs = "3.0.0"
 image = "0.25.10"
-rawlib = "0.7.1"
 regex = "1.13.2"
