@@ -1,12 +1,10 @@
 use chrono::{DateTime, NaiveDate};
 use libheif_rs::{ColorSpace, HeifContext, LibHeif, RgbChroma};
-use regex::{regex, Regex};
+use regex::regex;
 use scraper::{ElementRef, Html, Selector};
 use std::collections::HashMap;
-use std::error::Error;
 use std::fmt::{Debug, Display, Formatter};
-use std::fs::{File, OpenOptions};
-use std::io;
+use std::fs::OpenOptions;
 use std::io::Write;
 use std::process::Command;
 
